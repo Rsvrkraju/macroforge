@@ -1,0 +1,16 @@
+Upload these files directly to your GitHub repository root:
+
+index.html
+manifest.webmanifest
+sw.js
+icon-192.png
+icon-512.png
+
+Then enable GitHub Pages:
+Settings → Pages → Deploy from a branch → main → /root → Save
+
+After the site opens, on Android Chrome use:
+Three dots → Add to Home screen / Install app
+
+On iPhone Safari:
+Share → Add to Home Screen
